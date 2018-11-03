@@ -18,7 +18,7 @@ The fields are as follows
         * "Large" corresponds to h2
         * etc.
 
-To add this paragraph to a page, insert the following code block
+To display this in a template, insert the following code block
 ```php
 <?php
   $paraEnabled = get_field("paragraph-enabled");
