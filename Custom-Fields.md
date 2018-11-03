@@ -1,6 +1,9 @@
 ## Custom Fields Used
 
-### Paragraph (ACF)
+<details><summary>Paragraph</summary>
+
+# Paragraph (ACF)
+
 This ACF has 4 fields. 
 The fields are as follows
 * Enable Paragraph (True/False)
@@ -14,13 +17,7 @@ The fields are as follows
         * "Extremely Large" corresponds to h1
         * "Large" corresponds to h2
         * etc.
-
-
-<details><summary>To add this paragraph to a page, insert the following code block</summary>
-<p>
-
-#### 
-
+To add this paragraph to a page, insert the following code block
 ```php
 <?php
   $paraEnabled = get_field("paragraph-enabled");
@@ -37,6 +34,4 @@ The fields are as follows
   }
  ?>
 ```
-
-</p>
 </details>
