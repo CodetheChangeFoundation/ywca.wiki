@@ -17,6 +17,7 @@ The fields are as follows
         * "Extremely Large" corresponds to h1
         * "Large" corresponds to h2
         * etc.
+
 To add this paragraph to a page, insert the following code block
 ```php
 <?php
