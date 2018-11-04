@@ -4,8 +4,8 @@
 
 # Paragraph (ACF)
 
-This ACF has 4 fields. 
-The fields are as follows
+This ACF has 2 fields. 
+The fields are as follows:
 * Enable Paragraph (True/False)
     * Whether or not to display this paragraph
 * Paragraph (Text)
